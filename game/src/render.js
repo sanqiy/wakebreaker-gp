@@ -385,7 +385,8 @@ export function drawRace(ctx, state, ui) {
     ctx.fillStyle = kart.racer.body;
     rr(ctx, W - 172, y - 8, 22, 16, 4); ctx.fill();
     text(ctx, kart.racer.name, W - 142, y, 15, kart.isPlayer ? '#ffd23f' : '#ffffff', 'left', 800);
-    const gap = kart.finished ? formatTime(kart.finishTime)
+    const gap = state.phase === 'countdown' ? '—'
+      : kart.finished ? formatTime(kart.finishTime)
       : i === 0 ? '—' : `+${Math.max(0, (standings(state)[0].progress - kart.progress) / 400).toFixed(1)}`;
     text(ctx, gap, W - 34, y, 13, 'rgba(255,255,255,0.72)', 'right', 700);
   });
