@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WAKEBREAKER GP — ride their wake, break past</title>
+<meta name="description" content="A complete offline kart racer: 12 tracks in 4 cups, 8 racers, 6 items, 3 laps. Sit in a rival's wake to charge SURGE and slingshot past.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d3557'/%3E%3Cpath d='M8 44c10-8 18 4 28-4s14-6 20-2' stroke='%237bf1ff' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3Crect x='22' y='18' width='22' height='14' rx='6' fill='%23ffd23f'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; background: #0d1426; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas {
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.55);
+    touch-action: none;
+    cursor: pointer;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="WAKEBREAKER GP kart racing game"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
