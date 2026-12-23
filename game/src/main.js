@@ -180,7 +180,7 @@ function stageShot(name) {
   // position, with places/progress consistent for the frozen frame. Slots are
   // [gapBehindLeader, lateral] in finishing order; playerSlot picks yours.
   const formation = (leaderProgress, playerSlot, lap) => {
-    const slots = [[0, -18], [86, 34], [168, -30], [252, 26], [338, -36], [428, 30], [522, -24], [620, 20]];
+    const slots = [[0, -18], [74, 34], [191, -30], [263, 26], [397, -36], [471, 30], [589, -24], [664, 20]];
     const rivals = state.karts.filter((k) => !k.isPlayer);
     const order = [];
     let ri = 0;
@@ -211,6 +211,7 @@ function stageShot(name) {
     formation(leaderProgress, 1, 2);
     const player = state.karts[0];
     player.surge = 88; player.drafting = true; player.boostT = 1.1;
+    player.speed = 441;
     player.item = 'kite';
     state.time = 24.6;
     for (let i = 0; i < 26; i++) {
@@ -226,7 +227,7 @@ function stageShot(name) {
     formation(leaderProgress, 4, 2);
     const player = state.karts[0];
     player.item = 'gull';
-    player.surge = 57; player.drafting = true;
+    player.surge = 57; player.drafting = true; player.speed = 389;
     state.time = 27.3;
     const leader = state.karts.find((k) => k.place === 1);
     if (leader) leader.shieldT = 6;
@@ -242,12 +243,12 @@ function stageShot(name) {
     autopilot(9);
     const player = state.karts[0];
     const finishS = 3 * state.track.length;
-    const p = pointAt(state.track, finishS - 46);
+    const p = pointAt(state.track, finishS + 22);
     player.x = p.x; player.y = p.y;
     player.heading = Math.atan2(p.ty, p.tx);
-    player.vx = p.tx * 455; player.vy = p.ty * 455;
-    player.sample = p.index; player.progress = finishS - 46; player.lap = 3;
-    player.surge = 100; player.boostT = 1.4; player.item = 'cell';
+    player.vx = p.tx * 455; player.vy = p.ty * 455; player.speed = 452;
+    player.sample = p.index; player.progress = finishS + 22; player.lap = 3;
+    player.surge = 64; player.drafting = false; player.boostT = 1.4; player.item = 'cell';
     // Rivals trailing behind the line.
     state.karts.forEach((kart, i) => {
       if (kart.isPlayer) return;
