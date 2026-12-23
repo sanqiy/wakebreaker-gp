@@ -11,9 +11,9 @@ export const RACERS = [
   { name: 'MARA',  driver: 'Mara',   body: '#ef476f', trim: '#ffffff', skill: 0.992 },
   { name: 'JUNIPER', driver: 'Juniper', body: '#06d6a0', trim: '#073b2e', skill: 0.972 },
   { name: 'COBALT', driver: 'Cobalt', body: '#118ab2', trim: '#e0fbfc', skill: 0.986 },
-  { name: 'SABLE', driver: 'Sable',  body: '#3a2e5c', trim: '#ffd23f', skill: 0.958 },
+  { name: 'SABLE', driver: 'Sable',  body: '#5a189a', trim: '#e0aaff', skill: 0.958 },
   { name: 'POPPY', driver: 'Poppy',  body: '#ff7b54', trim: '#5c1a00', skill: 0.944 },
-  { name: 'FROST', driver: 'Frost',  body: '#caf0f8', trim: '#023e8a', skill: 0.98 },
+  { name: 'FROST', driver: 'Frost',  body: '#90e0ef', trim: '#ffffff', skill: 0.98 },
   { name: 'BRAMBLE', driver: 'Bramble', body: '#7fb069', trim: '#1b2a12', skill: 0.93 },
 ];
 
